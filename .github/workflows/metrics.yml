@@ -1,0 +1,78 @@
+name: Metrics
+
+# Renders metrics.svg for the profile README once a day and on demand.
+#
+# Privacy: this card must show PUBLIC data only. Client repositories are
+# private and their names must never appear on the profile.
+# - METRICS_TOKEN is a classic personal access token WITHOUT any scope
+#   (see SETUP.md). Without the repo scope the GitHub API returns public
+#   repositories, public events and public organisation memberships only,
+#   so no private repository name can reach the card. Never give this token
+#   the repo, read:org or read:user scope.
+# - Never list a private repository in repositories_skipped or any other
+#   option of this file: this file is public too.
+
+on:
+  schedule:
+    - cron: "17 4 * * *" # daily, 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit metrics.svg into this repository with GITHUB_TOKEN
+
+concurrency:
+  group: metrics
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # lowlighter/metrics v3.34, pinned to its commit
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          committer_message: "chore: update metrics.svg"
+          user: rickvano
+          filename: metrics.svg
+          template: classic
+          config_timezone: Europe/Amsterdam
+          config_display: large
+
+          # Base content: header, recent activity counts, community stats,
+          # repositories (licence, releases, stargazers) and metadata.
+          base: header, activity, community, repositories, metadata
+          base_hireable: no
+          base_indepth: no
+          repositories_affiliations: owner # own repositories only, no client or organisation repositories
+          repositories_forks: no
+
+          # Most used languages, from the public repositories above.
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+          plugin_languages_indepth: no
+
+          # Isometric contributions calendar with current and best streak
+          # and average commits per day.
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+          # Coding habits: commits per day of the week and per hour,
+          # from public events only.
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+
+          # Recent public activity. visibility public is a second lock next to
+          # the scope-less token.
+          plugin_activity: yes
+          plugin_activity_visibility: public
+          plugin_activity_limit: 5
+          plugin_activity_days: 14
+          plugin_activity_filter: all
