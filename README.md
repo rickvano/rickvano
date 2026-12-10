@@ -73,7 +73,14 @@ Reach me through the [contact page](https://www.van-oosten.nl/en/contact) or on 
 ### My GitHub contributions
 
 <div align="center">
-  <img src="metrics.svg" alt="GitHub metrics of rickvano: profile summary, contribution calendar and commit streaks" width="100%">
+  <img src="metrics.svg" alt="GitHub metrics of rickvano: profile summary" width="100%">
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rickvano&theme=github-dark-blue&hide_border=true&ring=D4A15A&fire=D4A15A&currStreakLabel=D4A15A">
+    <img src="https://streak-stats.demolab.com?user=rickvano&theme=default&hide_border=true&ring=B07D3A&fire=B07D3A&currStreakLabel=B07D3A" alt="Contribution streaks of rickvano">
+  </picture>
 </div>
 
 <div align="center">

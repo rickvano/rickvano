@@ -51,7 +51,7 @@ jobs:
 
           # Isometric contributions calendar with current and best streak
           # and average commits per day.
-          plugin_isocalendar: yes
+          plugin_isocalendar: no # off: Rick, 10 Dec 2026 (no 3D blocks); streaks come from the streak card in the README
           plugin_isocalendar_duration: full-year
           plugin_habits: no # explicitly off: Rick, 10 Dec 2026 (public repositories only, too little to show)
 
