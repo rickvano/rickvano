@@ -41,33 +41,18 @@ jobs:
           config_timezone: Europe/Amsterdam
           config_display: large
 
-          # Base content: header, recent activity counts, community stats,
-          # repositories (licence, releases, stargazers) and metadata.
-          base: header, activity, community, repositories, metadata
+          # Base content: the profile summary header only, so the card shows no
+          # empty activity, community or repositories sections.
+          base: header
           base_hireable: no
           base_indepth: no
           repositories_affiliations: owner # own repositories only, no client or organisation repositories
           repositories_forks: no
 
-          # Most used languages, from the public repositories above.
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_details: percentage
-          plugin_languages_limit: 8
-          plugin_languages_indepth: no
-
           # Isometric contributions calendar with current and best streak
           # and average commits per day.
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-
-          # Coding habits: commits per day of the week and per hour,
-          # from public events only.
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
 
           # Recent public activity. visibility public is a second lock next to
           # the scope-less token.

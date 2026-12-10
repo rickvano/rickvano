@@ -17,16 +17,63 @@
 
 </div>
 
+### My Business Central apps
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/app-logo.png" alt="" width="40" align="left">
+      <a href="https://marketplace.microsoft.com/en-US/product/PUBID.vanoostenadviesbv%7CAID.layout-365%7CPAPPID.469d8c66-965a-429f-bffd-85fe11ef3b9a"><b>Layout 365</b></a><br>
+      <sub>On AppSource</sub>
+      <p>Layout 365 gives Business Central's own reports a designed layout, lets you change it in a designer inside Business Central, and prints it inside Business Central itself.</p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/app-logo.png" alt="" width="40" align="left">
+      <a href="https://www.van-oosten.nl/en/customergate-365"><b>CustomerGate 365</b></a><br>
+      <sub>Product page</sub>
+      <p>Connect your website to Microsoft Dynamics 365 Business Central: quote requests, customer accounts and a customer portal where customers accept quotes.</p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/app-logo.png" alt="" width="40" align="left">
+      <a href="https://marketplace.microsoft.com/en-US/product/PUBID.vanoostenadviesbv%7CAID.adresdirect-365%7CPAPPID.19acc357-d761-4c50-9f6d-9c33c2c40d41"><b>AdresDirect 365</b></a><br>
+      <sub>On AppSource, free</sub>
+      <p>Type a Dutch post code and a house number on a customer, vendor or contact, and AdresDirect 365 fills in street, city and province from the BAG, the official address register of the Dutch Kadaster.</p>
+    </td>
+  </tr>
+</table>
+
+### Tech stack
+
+<p>
+<img src="https://img.shields.io/badge/Business%20Central-1B2A4E?style=for-the-badge" alt="Business Central">
+<img src="https://img.shields.io/badge/AL-1B2A4E?style=for-the-badge" alt="AL">
+<img src="https://img.shields.io/badge/AL--Go%20for%20GitHub-1B2A4E?style=for-the-badge" alt="AL-Go for GitHub">
+<img src="https://img.shields.io/badge/Azure-1B2A4E?style=for-the-badge" alt="Azure">
+<img src="https://img.shields.io/badge/PowerShell-1B2A4E?style=for-the-badge" alt="PowerShell">
+<img src="https://img.shields.io/badge/TypeScript-1B2A4E?style=for-the-badge" alt="TypeScript">
+<img src="https://img.shields.io/badge/GitHub%20Actions-1B2A4E?style=for-the-badge" alt="GitHub Actions">
+</p>
+
+### Work with me
+
+Contact me for a Business Central implementation, one of the apps above from AppSource, or a custom extension in AL.
+Reach me through the [contact page](https://www.van-oosten.nl/en/contact) or on [LinkedIn](https://www.linkedin.com/in/rickvanoosten).
+
 ### What I work on
 
-- **Business Central apps for AppSource:** [Layout 365](https://www.van-oosten.nl/en/layout-365) (designed document layouts, printed inside Business Central), [CustomerGate 365](https://www.van-oosten.nl/en/customergate-365) (connects your website and customer portal to Business Central) and [AdresDirect 365](https://www.van-oosten.nl/en/adresdirect-365) (Dutch addresses from the BAG, free).
 - **Business Central projects:** implementations, extensions in AL, integrations and SaaS migrations with [Van Oosten Advies B.V.](https://www.van-oosten.nl/en)
 - **How I build:** AL-Go for GitHub, automated tests, every analyzer clean, and measured before it is called fast.
+
+### Languages I write
+
+<img src="assets/languages.svg" alt="Languages: TypeScript 37%, AL 30%, Python 15%, HTML 4%, PowerShell 4%, Swift 3%, JavaScript 2%, CSS 2%, other 3%" width="100%">
+
+<sub>Measured across my own repositories, December 2026: code bytes per language, without generated, minified, bundled or vendored files.</sub>
 
 ### My GitHub contributions
 
 <div align="center">
-  <img src="metrics.svg" alt="GitHub metrics of rickvano: activity, repositories, languages, contribution calendar and habits" width="100%">
+  <img src="metrics.svg" alt="GitHub metrics of rickvano: profile summary, contribution calendar and commit streaks" width="100%">
 </div>
 
 <sub>The card is generated daily by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> from public repositories only.</sub>
