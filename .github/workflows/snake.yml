@@ -1,0 +1,33 @@
+name: Snake
+
+# Draws the contribution snake from the public contribution calendar (counts only, no repository names)
+# and publishes the two SVGs to the branch "output", which the README shows.
+on:
+  schedule:
+    - cron: "37 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Draw the snake
+        uses: Platane/snk@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#B07D3A&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#D4A15A
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Contribution snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

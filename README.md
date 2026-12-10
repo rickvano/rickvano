@@ -76,4 +76,11 @@ Reach me through the [contact page](https://www.van-oosten.nl/en/contact) or on 
   <img src="metrics.svg" alt="GitHub metrics of rickvano: profile summary, contribution calendar and commit streaks" width="100%">
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rickvano/rickvano/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/rickvano/rickvano/output/github-snake.svg" alt="A snake eating my contributions of the last year" width="100%">
+  </picture>
+</div>
+
 <sub>The card is generated daily by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> from public repositories only.</sub>
