@@ -29,8 +29,8 @@
     </td>
     <td width="33%" valign="top">
       <img src="assets/app-logo.png" alt="" width="40" align="left">
-      <a href="https://www.van-oosten.nl/en/customergate-365"><b>CustomerGate 365</b></a><br>
-      <sub>Product page</sub>
+      <a href="https://marketplace.microsoft.com/en-US/product/PUBID.vanoostenadviesbv%7CAID.customergate-365%7CPAPPID.31dc1c05-2ece-4b16-b42c-2b2d9486f761"><b>CustomerGate 365</b></a><br>
+      <sub>On AppSource</sub>
       <p>Connect your website to Microsoft Dynamics 365 Business Central: quote requests, customer accounts and a customer portal where customers accept quotes.</p>
     </td>
     <td width="33%" valign="top">
