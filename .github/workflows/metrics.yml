@@ -54,14 +54,6 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          # Coding habits: facts only (time of day, busiest days), from public events; no charts, no repository names.
-          plugin_habits: yes
-          plugin_habits_facts: yes
-          plugin_habits_charts: no
-          plugin_habits_from: 200
-          plugin_habits_days: 30
-          plugin_habits_trim: yes
-
           # Recent public activity. visibility public is a second lock next to
           # the scope-less token.
           plugin_activity: no # off: it printed whole comment texts, also personal ones
