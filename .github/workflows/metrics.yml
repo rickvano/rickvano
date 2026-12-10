@@ -71,7 +71,7 @@ jobs:
 
           # Recent public activity. visibility public is a second lock next to
           # the scope-less token.
-          plugin_activity: yes
+          plugin_activity: no # off: it printed whole comment texts, also personal ones
           plugin_activity_visibility: public
           plugin_activity_limit: 5
           plugin_activity_days: 14
