@@ -3,14 +3,14 @@
 <a href="https://www.van-oosten.nl/en">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/van-oosten-logo-inverse.svg">
-    <img src="assets/van-oosten-logo.svg" alt="Van Oosten" width="150">
+    <img src="assets/van-oosten-logo.svg" alt="Van Oosten" width="150" align="middle">
   </picture>
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.elevate-erp.nl">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/elevate-erp-logo-inverse.svg">
-    <img src="assets/elevate-erp-logo.svg" alt="Elevate ERP" width="200">
+    <img src="assets/elevate-erp-logo.svg" alt="Elevate ERP" width="190" align="middle">
   </picture>
 </a>
 
