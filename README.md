@@ -27,20 +27,20 @@ These apps are moving to [Elevate ERP](https://www.elevate-erp.nl) under new nam
     <td width="33%" valign="top">
       <img src="assets/app-logo.png" alt="" width="40" align="left">
       <a href="https://marketplace.microsoft.com/en-US/product/PUBID.vanoostenadviesbv%7CAID.layout-365%7CPAPPID.469d8c66-965a-429f-bffd-85fe11ef3b9a"><b>Layout 365</b></a><br>
-      <sub>On AppSource, becomes Elevate Report Designer</sub>
-      <p>Layout 365 gives Business Central's own reports a designed layout, lets you change it in a designer inside Business Central, and prints it inside Business Central itself.</p>
+      <sub>On AppSource</sub>
+      <p>Layout 365 gives Business Central's own reports a designed layout, lets you change it in a designer inside Business Central, and prints it inside Business Central itself.<br><sub>New name: Elevate Report Designer</sub></p>
     </td>
     <td width="33%" valign="top">
       <img src="assets/app-logo.png" alt="" width="40" align="left">
       <a href="https://marketplace.microsoft.com/en-US/product/PUBID.vanoostenadviesbv%7CAID.customergate-365%7CPAPPID.7c1f4a92-3b56-4d18-9e02-5a8c6d10bf47"><b>CustomerGate 365</b></a><br>
-      <sub>On AppSource, becomes Elevate Customer Portal</sub>
-      <p>Connect your website to Microsoft Dynamics 365 Business Central: quote requests, customer accounts and a customer portal where customers accept quotes.</p>
+      <sub>On AppSource</sub>
+      <p>Connect your website to Microsoft Dynamics 365 Business Central: quote requests, customer accounts and a customer portal where customers accept quotes.<br><sub>New name: Elevate Customer Portal</sub></p>
     </td>
     <td width="33%" valign="top">
       <img src="assets/app-logo.png" alt="" width="40" align="left">
       <a href="https://marketplace.microsoft.com/en-US/product/PUBID.vanoostenadviesbv%7CAID.adresdirect-365%7CPAPPID.19acc357-d761-4c50-9f6d-9c33c2c40d41"><b>AdresDirect 365</b></a><br>
-      <sub>On AppSource, free, becomes Elevate Address Lookup</sub>
-      <p>Type a Dutch post code and a house number on a customer, vendor or contact, and AdresDirect 365 fills in street, city and province from the BAG, the official address register of the Dutch Kadaster.</p>
+      <sub>On AppSource, free</sub>
+      <p>Type a Dutch post code and a house number on a customer, vendor or contact, and AdresDirect 365 fills in street, city and province from the BAG, the official address register of the Dutch Kadaster.<br><sub>New name: Elevate Address Lookup</sub></p>
     </td>
   </tr>
 </table>
