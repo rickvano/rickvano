@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://www.van-oosten.nl/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/van-oosten-logo-inverse.svg"><img src="assets/van-oosten-logo.svg" alt="Van Oosten" width="150" align="middle"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.elevate-erp.nl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elevate-erp-logo-inverse.svg"><img src="assets/elevate-erp-logo.svg" alt="Elevate ERP" width="190" align="middle"></picture></a>
+<a href="https://www.van-oosten.nl/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/van-oosten-logo-inverse.svg"><img src="assets/van-oosten-logo.svg" alt="Van Oosten" width="150" align="middle"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.elevate-erp.nl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elevate-erp-logo-inverse.svg"><img src="assets/elevate-erp-logo.svg" alt="Elevate ERP" width="170" align="middle"></picture></a>
 
 # Rick van Oosten
 
-**A Microsoft Dynamics 365 Business Central developer and consultant from the Netherlands, building AL extensions that keep Business Central simple, fast and well documented. Co-owner of [Elevate ERP](https://www.elevate-erp.nl).**
+**A Microsoft Dynamics 365 Business Central developer and consultant from the Netherlands, building AL extensions that keep Business Central simple, fast and well documented. Owner of [Van Oosten Advies](https://www.van-oosten.nl/en) and co-owner of [Elevate ERP](https://www.elevate-erp.nl).**
 
 <a href="https://www.van-oosten.nl/en"><img src="https://img.shields.io/badge/Website-van--oosten.nl-1B2A4E?style=for-the-badge&labelColor=856719" alt="Website: van-oosten.nl"></a>
 <a href="https://www.elevate-erp.nl"><img src="https://img.shields.io/badge/Elevate%20ERP-co--owner-1B2A4E?style=for-the-badge&labelColor=856719" alt="Elevate ERP: co-owner"></a>
@@ -59,8 +59,8 @@ Reach me through the [contact page](https://www.van-oosten.nl/en/contact) or on 
 
 ### What I work on
 
-- **Business Central projects:** implementations, extensions in AL, integrations and SaaS migrations with [Van Oosten Advies B.V.](https://www.van-oosten.nl/en)
-- **Elevate ERP:** co-owner, together with two partners. We implement Business Central and build our own apps for it.
+- **[Van Oosten Advies](https://www.van-oosten.nl/en):** my own company, for Business Central implementations, extensions in AL, integrations and SaaS migrations.
+- **[Elevate ERP](https://www.elevate-erp.nl):** co-owner with two partners. We implement Business Central and build our own apps for it.
 - **How I build:** AL-Go for GitHub, automated tests, every analyzer clean, and measured before it is called fast.
 
 ### Languages I write
